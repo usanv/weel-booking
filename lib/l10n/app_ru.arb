@@ -1,0 +1,23 @@
+{
+  "onboardingSkiResortsTitle": "Горнолыжные курорты",
+  "onboardingSkiResortsLocation": "Ташкент, Узбекистан",
+
+  "onboardingBeachVacationTitle": "Пляжный отдых",
+  "onboardingBeachVacationLocation": "Сочи, Россия",
+
+  "onboardingCityToursTitle": "Городские туры",
+  "onboardingCityToursLocation": "Алматы, Казахстан",
+  
+  "skip": "Пропустить",
+
+  "onboardingSlogan": "Найди, выбери, забронируй\nпросто и надежно.",
+
+  "createAccount": "Создать учетную запись",
+  "logIn": "Войти",
+
+  "legalAgreementPrefix": "Продолжая, Вы соглашаетесь с нашими ",
+  "legalTermsOfUse": "Условиями пользователя",
+  "legalPrivacyPolicyPrefix": " и подтверждаете, что прочли нашу ",
+  "legalPrivacyPolicy": "Политику конфиденциальности",
+  "legalCookiePolicy": " и использования файлов cookie."
+}
